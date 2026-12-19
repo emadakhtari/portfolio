@@ -49,11 +49,11 @@ A fully dynamic and responsive **Next.js** portfolio showcasing the skills and e
 
 ## 📸 Screenshots  
 <p align="center" style="padding-bottom: 10;">
-<img src='https://i.postimg.cc/2y1JY440/portfolio-dark.jpg' border='0' width="500" alt='diption'/>
+<img src='https://i.postimg.cc/LsWvtdcK/dark.jpg' border='0' width="500" alt='diption'/>
 </p>
 
 <p align="center" style="padding-bottom: 10;">
-<img src='https://i.postimg.cc/dVnNXHC8/portfolio-light.jpg' border='0' width="500" alt='diption'/>
+<img src='https://i.postimg.cc/bJ2gLCP2/light.jpg' border='0' width="500" alt='diption'/>
 </p>
 
 
